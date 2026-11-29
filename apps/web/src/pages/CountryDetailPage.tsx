@@ -29,10 +29,10 @@ export function CountryDetailPage() {
 
       <div className="grid gap-6 md:grid-cols-2">
         <Card title="Consumer Price Index" className="h-[400px]">
-          <MacroChart indicatorCode="CPI_YOY" countryIso2={country.iso2} title="Inflation" />
+          <MacroChart indicatorCode="CPI_YOY" countryIso2={country.iso2} />
         </Card>
         <Card title="Unemployment Rate" className="h-[400px]">
-          <MacroChart indicatorCode="UNEMPLOYMENT" countryIso2={country.iso2} title="Unemployment" />
+          <MacroChart indicatorCode="UNEMPLOYMENT" countryIso2={country.iso2} />
         </Card>
       </div>
     </div>
